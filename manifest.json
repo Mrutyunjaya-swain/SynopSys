@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "SynopSys",
+    "version": "1.0",
+    "description": "Summarize web pages and videos instantly.",
+    "permissions": ["scripting", "activeTab"],
+    "host_permissions": ["<all_urls>"],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "./icons/icon.png"
+    }
+}

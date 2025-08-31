@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SynopSys</title>
+    <link rel="stylesheet" href="styles.css">
+    <img id="image-container" src="" alt="Extracted Image" style="max-width: 100%; display: none; margin-top: 10px;">
+</head>
+<body>
+    <h2>SynopSys</h2>
+
+    <label for="summary-length">Summary Length:</label>
+    <select id="summary-length">
+        <option value="short">Short</option>
+        <option value="medium" selected>Medium</option>
+        <option value="long">Long</option>
+    </select>
+
+    <button id="summarize-btn">Summarize</button>
+
+    <div id="loading" style="display: none;">Summarizing...</div>
+
+    <div id="summary-container" style="display: none;">
+        <h3>Summary:</h3>
+        <p id="summary"></p>
+        <button id="copy-btn">Copy</button>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
